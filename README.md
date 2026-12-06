@@ -67,3 +67,31 @@ This assignment helped demonstrate the use of Pandas for DataFrame operations, h
 
 ## Submission
 Submitted as part of the Python Programming assignment.
+
+## Flight Price Prediction – EDA and Feature Engineering
+
+### Project Overview
+This project uses Business and Economy flight datasets to perform data cleaning, Exploratory Data Analysis (EDA), and Feature Engineering using Python.
+
+### Tasks Performed
+- Data loading and inspection
+- Data quality checks
+- Exploratory Data Analysis (EDA)
+- Date and time feature extraction
+- Data transformation
+- One-hot encoding
+- Final validation and CSV export
+
+### Tools Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+### Project Files
+The assignment files are available in the `Flight_price` folder.
+
+### Output
+The final cleaned and feature-engineered dataset is saved as `final_flight_dataset.csv`.
